@@ -1,0 +1,110 @@
+/* =======================================================
+   PALETA PROFESIONAL (LILA + NARANJA)
+   -------------------------------------------------------
+   Lila profundo:        #6A4C93
+   Lila pastel suave:    #EEE7F7
+   Naranja elegante:     #F08A24
+   Naranja oscuro:       #C76A1E
+   Gris oscuro:          #2D2D2D
+   Blanco hueso:         #FAFAFA
+   ======================================================= */
+
+/* Tipografía moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #EEE7F7;
+    color: #2D2D2D;
+    line-height: 1.7;
+    padding: 40px;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2.3rem;
+    color: #6A4C93;
+    font-weight: 600;
+}
+
+h2 {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    color: #6A4C93;
+    border-left: 6px solid #F08A24;
+    padding-left: 10px;
+    font-weight: 600;
+}
+
+/* Párrafo general */
+p {
+    margin-bottom: 20px;
+}
+
+/* Listas */
+ul, ol, dl {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+dt {
+    font-weight: bold;
+    color: #6A4C93;
+}
+
+dd {
+    margin-bottom: 15px;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FAFAFA;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background: #6A4C93;
+    color: white;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background: #F5EEF9;
+}
+
+tbody tr:hover {
+    background: #f7d4a8;
+    transition: 0.3s;
+}
+
+th {
+    font-weight: 600;
+}
+
+td {
+    color: #2D2D2D;
+}
+
+/* Estilo general */
+main {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
